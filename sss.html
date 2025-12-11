@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 500px;
+            background-color: orange;
+            padding: 20px;
+            margin: 40px auto;
+            border-radius: 10px;
+        }
+        .container h2 {
+            text-align: center;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select {
+            width: 70%;
+            padding: 6px;
+            margin: 5px 0 15px 0;
+        }
+        .gender-group {
+            margin-bottom: 15px;
+        }
+        button {
+            padding: 8px 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+    <p>Fill in this form to register</p>
+
+    <label>First Name</label><br>
+    <input type="text" placeholder="Enter your first name"><br>
+
+    <label>Last Name</label><br>
+    <input type="text" placeholder="Enter your last name"><br>
+
+    <label>E-mail</label><br>
+    <input type="email" placeholder="Enter your e-mail"><br>
+
+    <label>Date of Birth</label><br>
+    <input type="date"><br>
+
+    <label>Set Username</label><br>
+    <input type="text" placeholder="Set Username"><br>
+
+    <label>Set Password</label><br>
+    <input type="password" placeholder="Set password"><br>
+
+    <label>Gender</label><br>
+    <div class="gender-group">
+        <input type="radio" name="gender"> Male<br>
+        <input type="radio" name="gender"> Female<br>
+        <input type="radio" name="gender"> Others
+    </div>
+
+    <label>Course :</label><br>
+    <select>
+        <option>Course</option>
+        <option>B.Tech</option>
+        <option>B.Sc</option>
+        <option>B.Com</option>
+        <option>MBA</option>
+    </select><br>
+
+    <button>Register</button>
+</div>
+
+</body>
+</html>
